@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-05T16:00:54.627Z",
+  "updatedAt": "2026-10-17T20:23:56.431Z",
   "data": {
     "GE": {
       "nome": "Genova",
@@ -1352,10 +1352,15 @@
           "pendenza_media": 3.8,
           "difficolta": 220.79,
           "fatta": true,
-          "record_sec": 5117,
-          "record_data": "2016-10-17",
+          "record_sec": 4507,
+          "record_data": "2026-10-17",
           "note": null,
-          "storico": [],
+          "storico": [
+            {
+              "data": "2016-10-17",
+              "tempo_sec": 5117
+            }
+          ],
           "link_mappa": null,
           "gpx_file": "Passo Del Bracco (44°15'59.0''n 9°25'35.0''e).gpx"
         },
