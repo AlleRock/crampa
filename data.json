@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:47:48.133Z",
+  "updatedAt": "2026-12-05T20:07:35.556Z",
   "data": {
     "GE": {
       "nome": "Genova",
@@ -3317,7 +3317,26 @@
     },
     "IM": {
       "nome": "Imperia",
-      "salite": []
+      "salite": [
+        {
+          "id": 191,
+          "nome": "Poggio Di Sanremo",
+          "localita_partenza": "Via Aurelia",
+          "distanza_km": 3.6,
+          "alt_partenza": 28,
+          "alt_arrivo": 163,
+          "dislivello": 135,
+          "pendenza_media": 3.7,
+          "difficolta": 49.28,
+          "fatta": false,
+          "record_sec": null,
+          "record_data": null,
+          "note": null,
+          "storico": [],
+          "link_mappa": null,
+          "gpx_file": "Poggio Di Sanremo (Via Aurelia).gpx"
+        }
+      ]
     }
   }
 }
