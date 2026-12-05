@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-17T20:23:56.431Z",
+  "updatedAt": "2026-12-05T19:47:48.133Z",
   "data": {
     "GE": {
       "nome": "Genova",
@@ -3314,6 +3314,10 @@
           "gpx_file": "Capanne Di Cosola (Pianellette).gpx"
         }
       ]
+    },
+    "IM": {
+      "nome": "Imperia",
+      "salite": []
     }
   }
 }
