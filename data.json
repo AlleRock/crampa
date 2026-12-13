@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:36:51.436Z",
+  "updatedAt": "2026-12-13T19:37:28.813Z",
   "data": {
     "GE": {
       "nome": "Genova",
@@ -2771,24 +2771,6 @@
           "storico": [],
           "link_mappa": null,
           "gpx_file": "Valico Di Torrazza (San Gottardo).gpx"
-        },
-        {
-          "id": 192,
-          "nome": "Manie Vetta",
-          "localita_partenza": "Spotorno",
-          "distanza_km": 4.37,
-          "alt_partenza": 12,
-          "alt_arrivo": 319,
-          "dislivello": 307,
-          "pendenza_media": 7,
-          "difficolta": 214.13,
-          "fatta": false,
-          "record_sec": null,
-          "record_data": null,
-          "note": null,
-          "storico": [],
-          "link_mappa": null,
-          "gpx_file": "Manie Vetta (Spotorno)"
         }
       ]
     },
@@ -3007,6 +2989,24 @@
           ],
           "link_mappa": null,
           "gpx_file": "Passo Del Faiallo (San Pietro D'Olba).gpx"
+        },
+        {
+          "id": 192,
+          "nome": "Manie Vetta",
+          "localita_partenza": "Spotorno",
+          "distanza_km": 4.37,
+          "alt_partenza": 12,
+          "alt_arrivo": 319,
+          "dislivello": 307,
+          "pendenza_media": 7,
+          "difficolta": 214.13,
+          "fatta": false,
+          "record_sec": null,
+          "record_data": null,
+          "note": null,
+          "storico": [],
+          "link_mappa": null,
+          "gpx_file": "Manie Vetta (Spotorno)"
         }
       ]
     },
