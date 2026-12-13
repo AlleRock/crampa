@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:37:28.813Z",
+  "updatedAt": "2026-12-13T19:39:03.519Z",
   "data": {
     "GE": {
       "nome": "Genova",
@@ -3000,9 +3000,9 @@
           "dislivello": 307,
           "pendenza_media": 7,
           "difficolta": 214.13,
-          "fatta": false,
-          "record_sec": null,
-          "record_data": null,
+          "fatta": true,
+          "record_sec": 1776,
+          "record_data": "2026-12-12",
           "note": null,
           "storico": [],
           "link_mappa": null,
